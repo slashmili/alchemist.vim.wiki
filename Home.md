@@ -43,7 +43,7 @@ By default the docs are shown as markdown.
 
 ### Commands
 
-* ExDoc: ExDoc [module/function] provides document (press TAB to get autocomplete).
+* ExDoc: `ExDoc [module/function]` provides document (press TAB to get autocomplete).
 
 
 ### Optional plugin
