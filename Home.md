@@ -137,3 +137,15 @@ let g:alchemist_iex_term_split = 'split'
 ### Demo
 
 * [IEx Shell](https://asciinema.org/a/az7mfhhivm6v67awe0oq59xz8)
+
+## Mix
+Allows you to run Mix commands from vim.
+
+If you already have an existing _Mix_ command in vim, alchemist won't redefine this command.
+
+### Commands
+  * Mix: `Mix [command]` run mix command (press TAB to get commands autocomplete).
+
+### Demos
+
+  * [Execute Mix command from vim](https://asciinema.org/a/3fzt9gke37a1jg02tt011cyrx)
