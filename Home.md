@@ -9,7 +9,7 @@ This plugin uses [alchemist-server](https://github.com/tonini/alchemist-server) 
 
 * Auto completion: `<C-x><C-o>` while your are in INSERT mode.
 
-### Optional
+### Optional plugin
 
 * [deoplete](https://github.com/Shougo/deoplete.nvim)
 
@@ -30,7 +30,7 @@ This plugin uses [alchemist-server](https://github.com/tonini/alchemist-server) 
 * ExDoc: ExDoc [module/function] provides document (press TAB to get autocomplete).
 
 
-### Optional
+### Optional plugin
 
 * [AnsiEsc](https://github.com/powerman/vim-plugin-AnsiEsc) to see the docs in ansi color
 
