@@ -1,1 +1,2 @@
-* [Omni completion](#omni-completion)
+### [Omni completion](#omni-completion)
+### [ExDoc](#exdoc)
