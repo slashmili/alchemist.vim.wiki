@@ -85,12 +85,12 @@ let g:alchemist_tag_stack_map = '<C-T>'
 If you haven't build Elixir/Erlang from source, you need to set `g:alchemist#elixir_erlang_src` to be able to jump to Elixir/Erlang modules. 
 
 ```vim
-let g:alchemist#elixir_erlang_src = "/home/foo/src/"
+let g:alchemist#elixir_erlang_src = "/usr/local/share/src"
 ```
 
 This directory should contains two directories, elixir and otp
 ```
-/home/foo/src/
+/usr/local/share/src
 ├── elixir
 │ ├── CHANGELOG.md
 │ ├── lib
