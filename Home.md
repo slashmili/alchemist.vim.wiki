@@ -1,4 +1,6 @@
 #alchemist.vim
+<img src="https://github.com/slashmili/alchemist.vim/raw/master/logo.png" width="200" align="right">
+
 
 This plugin uses [alchemist-server](https://github.com/tonini/alchemist-server) to give inside about your elixir project in vim.
 
