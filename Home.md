@@ -111,3 +111,29 @@ This directory should contains two directories, elixir and otp
 * [Jump for Elixir/Erlang definition](https://asciinema.org/a/f32bc29pky7s9eqkyjmb33gia)
 
 ## IEx
+
+IEx shell within vim requires either [Neovim](https://github.com/neovim/neovim) or [ConqueShell](https://github.com/vim-scripts/Conque-Shell). For ConqueShell the setting `g:ConqueTerm_CloseOnEnd` should be enabled to properly exit IEx.
+
+### Commands
+* IEx: `IEx [command]` opens a new IEx session if none exists (iex -S mix). If one
+    already exists, it switches to that window (or reopens the window if it
+    was closed). can take a command, which it will run. For example: `:IEx h Enum.reverse`
+* IExHide: hides the window that the IEx session is in.
+
+### Configs
+
+* Set IEx terminal size. `:IEx` opens a new horizontal split for the IEx session. The size of the
+    split can be configured by changing `g:alchemist_iex_term_size`.
+
+```vim
+let g:alchemist_iex_term_size = 15
+```
+
+* Set IEx window split
+```vim
+let g:alchemist_iex_term_split = 'split'
+```
+
+### Demo
+
+* [IEx Shell](https://asciinema.org/a/az7mfhhivm6v67awe0oq59xz8)
