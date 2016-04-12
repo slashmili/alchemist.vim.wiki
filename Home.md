@@ -54,7 +54,7 @@ By default the docs are shown as markdown.
 * [Document lookup](https://asciinema.org/a/0omvy1g34y942cnaw00djz6sd)
 
 ## Jump to definition 
-For Jumping to Elixir/Erlang modules look at [g:alchemist#elixir_erlang_src](#configs) configs.
+This plugin works with user defined and downloaded hex packages, for Jumping to Elixir/Erlang source code look at [g:alchemist#elixir_erlang_src](#configs) configs.
 
 ### Short keys
 
