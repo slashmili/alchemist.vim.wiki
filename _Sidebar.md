@@ -1,1 +1,1 @@
-* Omni completion
+* [Omni completion](#omni-completion)
