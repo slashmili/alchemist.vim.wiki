@@ -8,3 +8,6 @@
   * [Short keys](#short-keys-2)
   * [Commands](#commands-1)
   * [Configs](#configs)
+* [IEx](iex)
+  * [Commands](#commands-2)
+  * [Configs](#configs-1)
