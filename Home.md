@@ -5,7 +5,7 @@ This plugin uses [alchemist-server](https://github.com/tonini/alchemist-server) 
 
 ## Omni completion 
 
-### Shortkeys
+### Short keys
 
 * Auto completion: `<C-x><C-o>` while your are in INSERT mode.
 
@@ -20,6 +20,22 @@ This plugin uses [alchemist-server](https://github.com/tonini/alchemist-server) 
 
 
 ## ExDoc
+
+### Short keys
+
+*  Press `K` while cursor is under a module or function in NORMAL mode.
+
+### Commands
+
+* ExDoc: ExDoc [module/function] provides document (press TAB to get autocomplete).
+
+
+### Optional
+
+* [AnsiEsc](https://github.com/powerman/vim-plugin-AnsiEsc) to see the docs in color
+
+### Demo
+
 
 ## Jump to definition 
 
