@@ -108,7 +108,7 @@ This directory should contains two directories, elixir and otp
 ### Demo
 
 * [Jump to definition](https://asciinema.org/a/bwkrbbujrbfhpc8i81m5tfp10)
-* [Jump for Elixir/Erlang definition](https://asciinema.org/a/f32bc29pky7s9eqkyjmb33gia)
+* [Jump for Elixir/Erlang source code](https://asciinema.org/a/f32bc29pky7s9eqkyjmb33gia)
 
 ## IEx
 
