@@ -2,7 +2,20 @@
 
 This plugin uses [alchemist-server](https://github.com/tonini/alchemist-server) to give inside about your elixir project in vim.
 
+## Installation
 
+### Dependencies
+* **Elixir** > v1.0.4 to run alchemist-server
+* **Python** _alchemist_client_ is the script that talks to _alchemist-server_
+
+### Setting up
+You can use your favourite VIM plugin mannger for installation, in this doc we use Vundle
+
+Add this line to your `.vimrc`
+
+```
+Plugin 'slashmili/alchemist.vim'
+```
 ## Omni completion 
 
 ### Short keys
@@ -20,6 +33,7 @@ This plugin uses [alchemist-server](https://github.com/tonini/alchemist-server) 
 
 
 ## ExDoc
+By default the docs are shown as markdown.
 
 ### Short keys
 
