@@ -38,5 +38,60 @@ This plugin uses [alchemist-server](https://github.com/tonini/alchemist-server) 
 * [Document lookup](https://asciinema.org/a/0omvy1g34y942cnaw00djz6sd)
 
 ## Jump to definition 
+For Jumping to Elixir/Erlang modules look at [g:alchemist#elixir_erlang_src](#configs) configs.
+
+### Short keys
+
+* Jump to the definition: Press `<C-]>` while cursor is under the keyword in NORMAL mode.
+* Jump through tag stack: Press `<C-T>` to jump between tag stack in NORMAL mode.
+
+### Commands
+
+* ExDef: `ExDef [module/function]` jumps to the definition.
+
+### Configs
+
+* Disable short keys
+
+In case you don't like `alchemist.vim` semi-tag functionality!
+```vim
+let g:alchemist_tag_disable = 1
+```
+
+* Change short keys bindings
+```vim
+let g:alchemist_tag_map = '<C-]>'
+let g:alchemist_tag_stack_map = '<C-T>'
+```
+
+* Set source path for Elixir and Erlang
+
+If you haven't build Elixir/Erlang from source, you need to set `g:alchemist#elixir_erlang_src` to be able to jump to Elixir/Erlang modules. 
+
+```vim
+let g:alchemist#elixir_erlang_src = "/home/foo/src/"
+```
+
+This directory should contains two directories, elixir and otp
+```
+/home/foo/src/
+├── elixir
+│ ├── CHANGELOG.md
+│ ├── lib
+│ ├── Makefile
+│ ├── ...
+├── otp
+│ ├── AUTHORS
+│ ├── lib
+│ │ ├── asn1
+│ │ ├── stdlib
+│ │ ├── ...
+│ ├── ...
+```
+
+### Demo
+
+* [Jump to definition](https://asciinema.org/a/bwkrbbujrbfhpc8i81m5tfp10)
+* [Jump for Elixir/Erlang definition](https://asciinema.org/a/f32bc29pky7s9eqkyjmb33gia)
 
 ## IEx
