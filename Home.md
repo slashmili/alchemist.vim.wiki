@@ -32,10 +32,10 @@ This plugin uses [alchemist-server](https://github.com/tonini/alchemist-server) 
 
 ### Optional
 
-* [AnsiEsc](https://github.com/powerman/vim-plugin-AnsiEsc) to see the docs in color
+* [AnsiEsc](https://github.com/powerman/vim-plugin-AnsiEsc) to see the docs in ansi color
 
 ### Demo
-
+* [Document lookup](https://asciinema.org/a/0omvy1g34y942cnaw00djz6sd)
 
 ## Jump to definition 
 
