@@ -141,7 +141,7 @@ let g:alchemist_iex_term_split = 'split'
 ## Mix
 Allows you to run Mix commands from vim.
 
-If you already have an existing _Mix_ command in vim, alchemist won't redefine this command.
+If you already have an existing _Mix_ command/plugin in vim, Alchemist won't redefine this command.
 
 ### Commands
   * Mix: `Mix [command]` run mix command (press TAB to get commands autocomplete).
