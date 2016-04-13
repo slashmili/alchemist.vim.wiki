@@ -7,7 +7,7 @@ This plugin uses [alchemist-server](https://github.com/tonini/alchemist-server) 
 ## Installation
 
 ### Dependencies
-* **Elixir** > v1.0.4 to run alchemist-server
+* **Elixir** > v1.0 to run alchemist-server
 * **Python** _alchemist_client_ is the script that talks to _alchemist-server_
 
 ### Setting up
