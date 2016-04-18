@@ -27,11 +27,13 @@ Plugin 'slashmili/alchemist.vim'
 ### Optional plugin
 
 * [deoplete](https://github.com/Shougo/deoplete.nvim)
+* [YouCompleteMe](https://github.com/Valloric/YouCompleteMe)
 
 ### Demo
 
 * [Vim Omni completion](https://asciinema.org/a/e7baviyz26ocd85w3c9ffwq6i)
 * [deoplete auto completion](https://asciinema.org/a/9uupb79bp90p9ji4jbfolvzuk)
+* [YouCompleteMe completion](https://asciinema.org/a/e248rtwzpqihkx7q35bv1oopj)
 
 
 ## ExDoc
