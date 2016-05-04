@@ -18,6 +18,9 @@ Add this line to your `.vimrc`
 ```
 Plugin 'slashmili/alchemist.vim'
 ```
+
+> alchemist-server is included into this report and YOU DON'T NEED to set it up separately
+
 ## Omni completion 
 
 ### Short keys
