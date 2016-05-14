@@ -30,7 +30,7 @@ Plugin 'slashmili/alchemist.vim'
 ### Optional plugin
 
 * [deoplete](https://github.com/Shougo/deoplete.nvim)
-* [YouCompleteMe](https://github.com/Valloric/YouCompleteMe)
+* [YouCompleteMe](https://github.com/Valloric/YouCompleteMe) (if it doesn't work for you [see here](https://github.com/slashmili/alchemist.vim/issues/33))
 
 ### Demo
 
