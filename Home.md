@@ -9,6 +9,7 @@ This plugin uses [alchemist-server](https://github.com/tonini/alchemist-server) 
 ### Dependencies
 * **Elixir** > v1.0 to run alchemist-server
 * **Python** _alchemist_client_ is the script that talks to _alchemist-server_
+* **vim-elixir** to enable syntax highlighting, indentation and etc.
 
 ### Setting up
 You can use your favourite VIM plugin mannger for installation, in this doc we use Vundle
