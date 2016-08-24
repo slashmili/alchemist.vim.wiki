@@ -24,7 +24,7 @@ Plugin 'slashmili/alchemist.vim'
 # Important Notes:
 * alchemist-server is included into this plugin and YOU DON'T NEED to set it up separately
 * auto complete and jump to definition only works if your project or newly added file has been compiled.
-Usually it's not a problem if you are building a web app with phoenix, because it gets compiled automatically. 
+Usually it's not a problem if you are building a web app with phoenix, because it gets compiled automatically while `mix phoenix.server` is running.
 
 ## Omni completion 
 
