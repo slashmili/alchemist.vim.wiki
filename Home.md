@@ -35,7 +35,7 @@ Usually it's not a problem if you are building a web app with phoenix, because i
 ### Optional plugin
 
 * [deoplete](https://github.com/Shougo/deoplete.nvim)
-* [YouCompleteMe](https://github.com/Valloric/YouCompleteMe) (if it doesn't work for you [see here](https://github.com/slashmili/alchemist.vim/issues/33))
+* [YouCompleteMe](https://github.com/Valloric/YouCompleteMe) (if it doesn't work for you [see here](https://github.com/slashmili/alchemist.vim/issues/33) and [here](https://github.com/larrylv/ycm-elixir))
 
 ### Demo
 
