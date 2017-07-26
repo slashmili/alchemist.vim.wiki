@@ -1,5 +1,11 @@
 ## Debug alchemist client
 
+### Requirements
+
+* Elixir 1.3 or above
+* Erlang 19 or above
+* Python
+
 ### PING
 The first thing you can do is to make sure Alchemist.vim works, cd to your elixir root project and execute `alchemist_client` and then type PING and wait for the PONG response
 ```
