@@ -11,6 +11,7 @@
 ### PING
 The first thing you can do is to make sure Alchemist.vim works, cd to your elixir root project and execute `alchemist_client` and then type PING and wait for the PONG response
 ```
+cd ~/my/elixir/project
 ~/.vim/bundle/alchemist.vim/alchemist_client -d ./
 PING
 PONG
