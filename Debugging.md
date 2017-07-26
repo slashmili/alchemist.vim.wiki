@@ -1,3 +1,5 @@
+> document is work in progress
+
 ## Debug alchemist client
 
 ### Requirements
