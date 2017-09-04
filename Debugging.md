@@ -10,7 +10,7 @@
 
 
 ### Sample file
-Create a file called `sample.exs` and add this content. You may change `MyApp` to your own app module
+Create a file called `sample.exs` and add this content.
 ```elixir
 Enum.map
 CustomModule
