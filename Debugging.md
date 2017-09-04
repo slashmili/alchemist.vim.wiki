@@ -21,19 +21,19 @@ CustomModule.foo
 
 Looks up for the file that a module is defined in with:
 ```
-~/.vim/bundle/alchemist.vim/alchemist_client -d./ -c1 -l1 --request=definition < sample.exs
+~/.vim/bundle/alchemist.vim/elixir_sense_client -d./ -c1 -l1 --request=definition < sample.exs
 /private/tmp/elixir-20170623-69066-glynnh/elixir-1.4.5/lib/elixir/lib/enum.ex:0
 ```
 
 And lookup line of definition of a function with:
 ```
-~/.vim/bundle/alchemist.vim/alchemist_client -d./ -c6 -l1 --request=definition < sample.exs
+~/.vim/bundle/alchemist.vim/elixir_sense_client -d./ -c6 -l1 --request=definition < sample.exs
 /private/tmp/elixir-20170623-69066-glynnh/elixir-1.4.5/lib/elixir/lib/enum.ex:0
 ```
 
 Look for Docs with : 
 ```
-~/.vim/bundle/alchemist.vim/alchemist_client -d./ -c6 -l1 --request=docs < sample.exs
+~/.vim/bundle/alchemist.vim/elixir_sense_client -d./ -c6 -l1 --request=docs < sample.exs
 > Enum.map(enumerable, fun)
 
 ### Specs
@@ -67,13 +67,13 @@ end
 
 Now let's see Alchemist.vim can find the file and definition 
 ```
-~/.vim/bundle/alchemist.vim/alchemist_client -d./ -c1 -l2 --request=definition < sample.exs
+~/.vim/bundle/alchemist.vim/elixir_sense_client -d./ -c1 -l2 --request=definition < sample.exs
 /Users/milad/myapp/lib/custom_module.ex:1
 ```
 > If the result is empty, run `mix compile` and retry again
 
 And lookup line of definition with `DEFLX`
 ```
-~/.vim/bundle/alchemist.vim/alchemist_client -d./ -c14 -l3 --request=definition < sample.exs
+~/.vim/bundle/alchemist.vim/elixir_sense_client -d./ -c14 -l3 --request=definition < sample.exs
 /Users/milad/dev/myapp/lib/custom_module.ex:2
 ```
