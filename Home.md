@@ -2,13 +2,14 @@
 <img src="https://github.com/slashmili/alchemist.vim/raw/master/logo.png" width="200" align="right">
 
 
-This plugin uses [alchemist-server](https://github.com/tonini/alchemist-server) to give inside about your elixir project in vim.
+This plugin uses [ElixirSense](https://github.com/msaraiva/elixir_sense) to give inside about your elixir project in vim.
 
 ## Installation
 
 ### Dependencies
-* **Elixir** > v1.0 to run alchemist-server
-* **Python** _alchemist_client_ is the script that talks to _alchemist-server_
+* **Elixir** > v1.3 to run alchemist-server
+* **OTP** 19 and above
+* **Python** _elixir_sense_client_ is the script that talks to _ElixirSense_
 * **vim-elixir** to enable syntax highlighting, indentation and etc.
 
 ### Setting up
@@ -22,7 +23,7 @@ Plugin 'slashmili/alchemist.vim'
 
 > 
 # Important Notes:
-* alchemist-server is included into this plugin and YOU DON'T NEED to set it up separately
+* ElixirSense is included into this plugin and YOU DON'T NEED to set it up separately
 * auto complete and jump to definition only works if your project or newly added file has been compiled.
 Usually it's not a problem if you are building a web app with phoenix, because it gets compiled automatically while `mix phoenix.server` is running.
 
@@ -55,10 +56,6 @@ By default the docs are shown as markdown.
 
 * ExDoc: `ExDoc [module/function]` provides document (press TAB to get autocomplete).
 
-
-### Optional plugin
-
-* [AnsiEsc](https://github.com/powerman/vim-plugin-AnsiEsc) to see the docs in ansi color
 
 ### Demo
 * [Document lookup](https://asciinema.org/a/0omvy1g34y942cnaw00djz6sd)
