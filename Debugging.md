@@ -8,6 +8,26 @@
 * Erlang 19 or above
 * Python
 
+### Enable debug mode
+
+open [elixir_sense_client](https://github.com/slashmili/alchemist.vim/blob/master/elixir_sense_client#L6) and enable debug mode. Use the logs when you are creating an issue
+
+```diff
+diff --git a/elixir_sense_client b/elixir_sense_client
+index 3a9d62c..53b3a6a 100755
+--- a/elixir_sense_client
++++ b/elixir_sense_client
+@@ -3,7 +3,7 @@ from __future__ import print_function
+ import os, sys, getopt
+ from elixir_sense import ElixirSenseClient
+
+-debug = False
++debug = True
+
+ read_stdin = vars(__builtins__).get('raw_input',input)
+```
+
+If you are on linux, the logs goes to `syslog`, in Mac it goes to `/tmp/log.log`
 
 ### Sample files
 Create a file called `sample.exs` in your mix project and add this content.
