@@ -9,14 +9,23 @@
 * Python
 
 
-### Sample file
-Create a file called `sample.exs` and add this content.
+### Sample files
+Create a file called `sample.exs` in your mix project and add this content.
 ```elixir
 Enum.map
 CustomModule
 CustomModule.foo
 ```
 
+Create `lib/custom_module.ex` with this content in your project
+
+```
+defmodule CustomModule do
+  def foo do
+    :ok
+  end
+end
+```
 ### Lookup Elixir's Library
 
 Looks up for the file that a module is defined in with:
@@ -55,15 +64,7 @@ For maps, the function expects a key-value tuple.
 ```
 ### Lookup Project's Library
 
-Create `lib/custom_module.ex` with this content in your project
 
-```
-defmodule CustomModule do
-  def foo do
-    :ok
-  end
-end
-```
 
 Now let's see Alchemist.vim can find the file and definition 
 ```
