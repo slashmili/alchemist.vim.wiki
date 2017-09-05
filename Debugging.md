@@ -28,7 +28,7 @@ end
 ```
 ### Lookup Elixir's Library
 
-Looks up for the file that a module is defined in with:
+Look up for the file that a module is defined in with:
 ```
 ~/.vim/bundle/alchemist.vim/elixir_sense_client -d./ -c1 -l1 --request=definition < sample.exs
 /private/tmp/elixir-20170623-69066-glynnh/elixir-1.4.5/lib/elixir/lib/enum.ex:0
