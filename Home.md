@@ -1,4 +1,4 @@
-#alchemist.vim
+# Alchemist.vim
 <img src="https://github.com/slashmili/alchemist.vim/raw/master/logo.png" width="200" align="right">
 
 
