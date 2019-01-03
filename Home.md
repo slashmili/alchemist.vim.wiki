@@ -173,3 +173,11 @@ compiled will allow us to translate it correctly to a relative path in the
 local file system.
 
     let g:alchemist_compile_basepath = '/app/'
+
+## What about formatting Elixir files on file save?
+This plugin doesn't do that for you!
+However it's simple to set it up in your vim
+
+```
+autocmd BufWritePost *.exs,*.ex silent :!mix format %
+```
